@@ -17,6 +17,41 @@
 <strong>Valoración</strong>: los clientes podrán valorar de 0 a 5 los locales que hayan alquilado o las fiestas a las que hayan asistido. De las valoraciones se guardará: el valor, un comentario opcional y el cliente.<br><br>
 
 <h1><u>Historias de usuario</u></h1>
+
+<table>
+<tr>
+<th align="center">ID</th>
+<th align="center">Asunto</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Consultar locales y fiestas</td>
+</tr>
+<tr><th colspan="2" align="center">Como</td></tr>
+<tr><td colspan="2" align="center">Usuario no registrado</td></tr>
+<tr><th colspan="2" align="center">Para</th></tr>
+<tr><td colspan="2" align="center">Poder consultar las fiestas y locales de la aplicación</td></tr>
+<tr><th colspan="2" align="center">Quiero</th></tr>
+<tr><td colspan="2" align="center">Poder listar las fiestas y locales de Acme-Party</td></tr>
+</table>
+
+<table>
+<tr>
+<th align="center">ID</th>
+<th align="center">Asunto</th>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Enviar mensajes a otros usuarios</td>
+</tr>
+<tr><th colspan="2" align="center">Como</td></tr>
+<tr><td colspan="2" align="center">Usuario registrado</td></tr>
+<tr><th colspan="2" align="center">Para</th></tr>
+<tr><td colspan="2" align="center">poder comunicarme conotro usuario</td></tr>
+<tr><th colspan="2" align="center">Quiero</th></tr>
+<tr><td colspan="2" align="center">Poder enviar mensajes a otros usuarios registrados en la aplicación Acme-Party</td></tr>
+</table>
+
 <table>
 <tr>
 <th align="center">ID</th>
